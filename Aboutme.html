@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="description" content="Portfolio of Mujtaba Ahmed — Aspiring Web Developer with skills in Front-End, Data Analysis, and UX/UI.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Webpage Tittle and Favicon-->
+    <title>About Me</title>
+    <link rel="icon" href="images/favicon_custom.png">
+
+    <!--Google Fonts API-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <!--CSS Stylesheet-->
+    <link rel="stylesheet" href="aboutme.css">
+</head>
+
+<body>
+    <!--Header of the website-->
+    <header id="head">
+        <div id="logo">
+        <img id="i1" src="images/logo.png" alt="Logo">
+        </div>
+
+        <!--Navigation Bar-->
+        <nav>
+            <div id="nv">
+            <a class="navlinks" href="#head">Home</a>
+            <a class="navlinks" href="#AboutMe">About</a>
+            <a class="navlinks" href="#skills">Skills</a>
+            <a class="navlinks" href="#portfolio">Project</a>
+            <a class="navlinks" href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!--Hero Section of the website-->
+    <section id="Hero">
+        <div id="Pic">
+            <img id="i2" src="images/b3.png" alt="Picture of MJ">
+        </div>
+
+        <!--Intro Details-->
+        <div id="me">
+            <h1 id="h1">Hi, I'm MJ 👋👋</h1>
+            <h3 id="h2">Aspiring Web Developer | Passion for Front-End & Data Analysis</h3>
+            
+        <!--Contact Me Button-->
+        <a id="butlink" href="#contact">
+        <button id="cntme" >Contact Me</button>
+        </a>
+
+        </div>
+    </section>
+
+    <hr>
+    <!--Hero Section of the website-->
+    <section id="AboutMe">
+        <h1 class="headings" id="AbMe"><u>About Me</u></h1>
+        <div id="description">
+            <p>I’m Mujtaba Ahmed, someone who has always been curious about how things work—whether it’s the structure of a web page or the story hidden in a dataset. My journey began with a love for creating clean, functional websites, but along the way, I discovered an equal passion for data analysis—finding meaning in numbers and trends.</p>
+            <p>Today, I aim to bring these two worlds together. For me, web development is about building experiences that people enjoy, while data analysis is about uncovering insights that drive smarter decisions. Blending design, code, and data, I strive to create work that is not just visually appealing, but also purposeful and impactful.</p>
+        </div>
+    </section>
+
+    <hr>
+    <!--Skills Section of the website-->
+    <section id="skills">
+        <h1 class="headings"><u>My Skills</u></h1>
+
+        <section id="skill_box">
+        <div class="skill">
+            <img class="skllog" src="images/html.png" alt="HTML Logo">
+            <p>HTML</p>
+        </div>
+        <div class="skill">
+            <img class="skllog" src="images/CSS.png" alt="CSS Logo">
+            <p>CSS</p>
+        </div>
+        <div class="skill">
+            <img class="skllog" src="images/JS.png" alt="JavaScript Logo">
+            <p>JavaScript</p>
+        </div>
+        <div class="skill">
+            <img class="skllog" src="images/DA.png" alt="Data Analysis Logo">
+            <p>Data Analysis</p>
+        </div>
+        <div class="skill">
+            <img class="skllog" src="images/ux.jpg" alt="UX/UI Logo">
+            <p>UX/UI Design</p>
+        </div>
+        </section>
+    </section>
+
+    <hr>
+    <!--Portfolio Section of the website-->
+    <section id="portfolio">
+        <h1 class="headings"><u>My Projects</u></h1>
+
+        <section id="proj_box">
+            <div class="proj">
+            <img class="prj" src="images/proj1.PNG" alt="MJ About Me Page">
+            <p class="de">About Me Page</p>
+            <p class="des">A minimal yet modern About Me page designed with HTML/CSS, reflecting my personality and passion for web development and data analysis.</p>
+            <a href="Aboutme.html">
+                <button class="progbut">View Project</button>
+            </a>
+        </div>
+        <div class="proj">
+            <img class="prj" src="images/proj1.PNG" alt="MJ About Me Page">
+            <p class="de">About Me Page</p>
+            <p class="des">A minimal yet modern About Me page designed with HTML/CSS, reflecting my personality and passion for web development and data analysis.</p>
+            <a href="C:\Users\User\Desktop\Work\Aboutme.html">
+                <button class="progbut">View Project</button>
+            </a>
+        </section>
+    </section>
+
+    <hr>
+    <!--Contact Section-->
+    <section id="contact">
+        <h1 class="headings"><u>Contact Me</u></h1>
+        <p>Feel free to reach out for collaborations or opportunities.</p>
+
+        <div id="weblinks">
+            <a href="mailto:ahmedm.3571@gmail.com">
+            <img class="wl" src="images/email.png" alt="Email Icon">
+            </a>
+
+            <a href="">
+            <img class="wl" src="images/ln.png" alt="LinkedIn Icon">
+            </a>
+
+            <a href="">
+            <img class="wl" src="images/git.svg" alt="GitHub Icon">
+            </a>
+        </div>
+
+        <div id="cntform">
+            <form action="process.php" method="post" enctype="text/plain">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Dane" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Dane@gmail.com" required>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <textarea id="message" required placeholder="Your Message"></textarea>
+                <br>
+
+                <input id="sub" type="submit">
+            </form>
+        </div>
+    </section>
+
+    <!--Footer of the website-->
+    <footer id="foot">
+        <p>&copy; 2025 MJ — All Rights Reserved</p>
+
+        <!--flex me is jaga ul tag ki waja se format issue a raha tha-->
+        <div id="end">
+            <a class="liks" href="#head">Home</a>|
+            <a class="liks" href="#AboutMe">About</a>|
+            <a class="liks" href="#contact">Contact</a>
+        </div>
+
+        <p>Keep building, keep learning — every step forward creates your future.</p>
+    </footer>
+</body>
+</html>
